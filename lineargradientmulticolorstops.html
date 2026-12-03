@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>'
+    <head>
+        <style>
+            #grad1 {
+                height: 200px;
+                background-color: crimson;
+                background-image: linear-gradient(crimson, grey, pink);
+            }
+            #grad2 {
+                height:200px;
+                ackground-color: crimson;
+                background-image: linear-gradient(crimson, grey, pink, blue, beige);
+            }
+            #grad2 {
+                height:200px;
+                ackground-color: crimson;
+                background-image: linear-gradient(crimson 20%, grey 30%, pink 50%);
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Linear Gradient- Multiple Color Stops</h1>
+        <p><strong>Note:</strong>Color stops are spaced evenly when no percents are specified.</p>
+        <h2>3 color stops(evenly spaced)</h2>
+        <div id="grad1"></div>
+        <h2>color stops(evenly spaced)</h2>
+        <div id="grad2"></div>
+        <h2>3 color stops(not evenly spaced)</h2>
+        <div id="grad3"></div>
+    </body>
+</html>

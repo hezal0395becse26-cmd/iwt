@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 21-22: Comprehensive CSS Styling</title>
+
+    <!-- EXTERNAL CSS LINK -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- INTERNAL CSS BLOCK -->
+    <style>
+        /* Internal Element & Class Styling */
+        .internal-banner {
+            background-color: #fff8e7;
+            border: 2px dashed #fbc531;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .internal-banner h3 {
+            color: darkgoldenrod; /* Named color */
+            margin-top: 0;
+            font-style: italic;
+            font-size: 1.4em;
+        }
+
+        .color-swatch-container {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .swatch {
+            padding: 15px;
+            color: white;
+            font-weight: bold;
+            border-radius: 6px;
+            flex: 1;
+            min-width: 150px;
+            text-align: center;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 style="margin: 0; font-size: 2.5rem; letter-spacing: 1px;">Web Technologies Lab: CSS Masterclass</h1>
+        <p style="margin-top: 10px; font-size: 1.1rem; color: #dcdde1;">
+            Demonstrating Inline, Internal, and External CSS Architecture
+        </p>
+    </header>
+
+    <div id="page-wrapper">
+
+        <!-- SECTION 1: INLINE CSS DEMONSTRATION -->
+        <section class="card">
+            <h2 class="section-heading">1. Inline CSS Demonstration</h2>
+            <p style="background-color: #ffeaa7; color: #d63031; padding: 15px; border-left: 5px solid #d63031; font-family: 'Courier New', monospace; font-size: 17px;">
+                <strong>Inline Styled Text:</strong> This entire paragraph is styled directly inside its HTML opening tag using the <code>style="..."</code> attribute. Inline CSS has the highest specificity and overrides internal and external rules.
+            </p>
+        </section>
+
+        <!-- SECTION 2: INTERNAL CSS DEMONSTRATION -->
+        <section class="internal-banner">
+            <h3>2. Internal CSS Demonstration</h3>
+            <p>
+                This container and its heading are controlled by the <code>&lt;style&gt;</code> block inside the <code>&lt;head&gt;</code> of this HTML file. It uses a <strong>named color</strong> (<code>darkgoldenrod</code>), italic font styling, and a dashed border.
+            </p>
+        </section>
+
+        <!-- SECTION 3: COLOR FORMATS -->
+        <section class="card">
+            <h2 class="section-heading">3. CSS Color Models</h2>
+            <p>CSS supports multiple ways to define colors across elements:</p>
+            <div class="color-swatch-container">
+                <div class="swatch" style="background-color: crimson;">Named: crimson</div>
+                <div class="swatch" style="background-color: #8e44ad;">Hex: #8e44ad</div>
+                <div class="swatch" style="background-color: rgb(39, 174, 96);">RGB: (39, 174, 96)</div>
+                <div class="swatch" style="background-color: rgba(41, 128, 185, 0.75);">RGBA: 75% Opacity</div>
+                <div class="swatch" style="background-color: hsl(28, 80%, 52%);">HSL: (28, 80%, 52%)</div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: TYPOGRAPHY & TEXT STYLING -->
+        <section id="typography-showcase">
+            <h2 class="section-heading">4. Typography & Text Styling</h2>
+            
+            <p class="uppercase-spaced">Uppercase Text with Letter & Word Spacing</p>
+            
+            <p class="indented-paragraph">
+                This paragraph demonstrates <strong>text-indent</strong> (40px on the first line) and <strong>justified text alignment</strong>, commonly used in articles, essays, and formal reports to create clean edges on both the left and right margins of the text block.
+            </p>
+
+            <p>
+                Text decorations allow visual emphasis: you can show <span class="strikethrough-text">deprecated pricing or old rules</span> alongside <span class="underline-wavy">highlighted wavy underlines</span>.
+            </p>
+        </section>
+
+        <!-- SECTION 5: CSS UNITS REFERENCE -->
+        <section class="card">
+            <h2 class="section-heading">5. CSS Measurement Units Used</h2>
+              <p> CSS Measurement units are px, rem, em, %.</p>
+            </section>
+    </div>
+</body>
+</html>

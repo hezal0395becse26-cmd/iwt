@@ -1,0 +1,1 @@
+If this experiment uses images, audio, or video, copy the required media files into this folder and ensure the filenames in the HTML match. Local computer paths from the original document have been converted to relative filenames where detected.

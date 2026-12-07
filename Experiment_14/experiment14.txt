@@ -1,0 +1,6 @@
+Experiment No. 14
+
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment ,spacing, direction, wrapping and sizing.
+
+Program file: experiment14.html
+The HTML code is saved in the accompanying .html file.

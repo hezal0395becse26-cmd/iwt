@@ -1,0 +1,6 @@
+Experiment No. 12
+
+Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selector along with specificity, and inheritance.
+
+Program file: experiment12.html
+External stylesheet: styles.css (included in this folder). The HTML also contains internal and inline CSS as shown in the practical file.

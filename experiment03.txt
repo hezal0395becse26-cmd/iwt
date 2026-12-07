@@ -1,0 +1,6 @@
+Experiment No. 3
+
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside> and <footer>.
+
+Program file: experiment03.html
+The HTML code is saved in the accompanying .html file.

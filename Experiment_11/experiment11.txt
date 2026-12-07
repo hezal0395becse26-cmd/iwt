@@ -1,0 +1,6 @@
+Experiment No. 11
+
+Aim:  Create a webpage and style it using internal, inline, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Program file: experiment11.html
+External stylesheet: styles.css (included in this folder). The HTML also contains internal and inline CSS as shown in the practical file.

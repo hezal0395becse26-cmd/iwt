@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Basic Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            font-size: 1rem;
+        }
+
+        /* Header */
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 14px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #e63946;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            padding: 12px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Main Heading */
+        .heading {
+            text-align: center;
+            margin: 20px;
+            font-size: 26px;
+            color: #222;
+        }
+
+        /* News Container */
+        .news-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 15px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* News Cards */
+        .news-card {
+            background-color: white;
+            flex: 0 1 280px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px gray;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* News Images */
+        .news-card img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* News Title */
+        .news-card h2 {
+            color: #e63946;
+            font-size: 20px;
+            margin: 12px 0;
+        }
+
+        /* News Description */
+        .news-card p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* Read More Button */
+        button {
+            background-color: #e63946;
+            color: white;
+            border: none;
+            padding: 9px 15px;
+            margin-top: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            align-self: flex-start;
+        }
+
+        button:hover {
+            background-color: #222;
+        }
+
+        /* Hover Effect */
+        .news-card:hover {
+            transform: translateY(-4px);
+            transition: 0.3s;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        footer p {
+            margin-top: 5px;
+        }
+
+        /* Tablet Breakpoint */
+        @media screen and (max-width: 900px) {
+
+            .news-card {
+                flex-basis: 260px;
+            }
+
+            header h1 {
+                font-size: 26px;
+            }
+
+        }
+
+        /* Mobile Breakpoint */
+        @media screen and (max-width: 600px) {
+
+            header {
+                padding: 15px;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .news-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .news-card {
+                width: 90%;
+                max-width: 320px;
+                flex: none;
+            }
+
+            .heading {
+                font-size: 22px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>DAILY NEWS</h1>
+        <p>Your Trusted Source of Latest News</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">India</a>
+        <a href="#">World</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Entertainment</a>
+    </nav>
+
+    <!-- Main Heading -->
+    <h1 class="heading">Latest News</h1>
+
+    <!-- News Container -->
+    <div class="news-container">
+
+        <!-- News 1 -->
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500" alt="Newspaper">
+
+            <h2>National News</h2>
+
+            <p>Get the latest updates about important events, government activities and news from across India.</p>
+
+            <button>Read More</button>
+        </div>
+
+        <!-- News 2 -->
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=500" alt="World News">
+
+            <h2>World News</h2>
+
+            <p>Read about international events, global politics and important developments around the world.</p>
+
+            <button>Read More</button>
+        </div>
+
+        <!-- News 3 -->
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500" alt="Sports">
+
+            <h2>Sports News</h2>
+
+            <p>Stay updated with cricket, football and other sports events, matches and tournaments.</p>
+
+            <button>Read More</button>
+        </div>
+
+        <!-- News 4 -->
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500" alt="Technology">
+
+            <h2>Technology News</h2>
+
+            <p>Discover the latest technology, computers, artificial intelligence and new inventions.</p>
+
+            <button>Read More</button>
+        </div>
+
+
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <h3>Daily News Portal</h3>
+        <p>Stay Updated With The Latest News</p>
+    </footer>
+
+</body>
+</html>

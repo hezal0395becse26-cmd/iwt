@@ -1,0 +1,6 @@
+Experiment No. 6
+
+Aim: A college want to collect student information through an online registration portal. Create an HTML5 form using text field , password field, radio buttons, checkboxes , dropdown list, text area, and buttons.
+
+Program file: experiment06.html
+The HTML code is saved in the accompanying .html file.

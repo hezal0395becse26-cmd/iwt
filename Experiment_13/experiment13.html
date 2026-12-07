@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            margin: 0;
+            padding: 20px;
+            color: black;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            width: 70%;
+            margin: auto;
+            padding: 25px;
+            border: 2px solid navy;
+            border-radius: 10px;
+        }
+
+        .heading {
+            color: darkred;
+            text-align: center;
+        }
+
+        .info {
+            background-color: lightyellow;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 5px;
+        }
+
+        .highlight {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: purple;
+            text-align: center;
+            font-size: 25px;
+        }
+
+        #footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+            margin: 5px;
+        }
+
+        input[type="email"] {
+            border: 2px solid green;
+            padding: 8px;
+            margin: 5px;
+        }
+
+        /* Combined Selector */
+        h2, h3 {
+            color: darkgreen;
+        }
+
+        .profile p {
+            font-family: Arial;
+        }
+
+        /* Specificity Example */
+        p {
+            color: black;
+        }
+
+        .special {
+            color: orange;
+        }
+
+        #important {
+            color: red;
+        }
+
+        /* Inheritance */
+        .profile {
+            font-family: Verdana;
+        }
+
+        .profile h2 {
+            text-decoration: underline;
+        }
+
+        /* Button Styling */
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>STUDENT PROFILE WEBPAGE</h1>
+
+    <div class="profile">
+
+        <h2 class="heading">My Personal Profile</h2>
+
+        <h2 id="student-name">Name: Hezal</h2>
+
+        <div class="info">
+
+            <h3>About Me</h3>
+
+            <p>
+                Hello! My name is Hezal.
+                I am a B.Tech Computer Science student.
+                I am interested in learning programming,
+                web development and new technologies.
+            </p>
+
+        </div>
+
+        <div class="info">
+
+            <h3>Educational Details</h3>
+
+            <p><b>Course:</b> B.Tech CSE</p>
+
+            <p><b>University:</b> Chitkara University</p>
+
+            <p><b>Semester:</b> First Semester</p>
+
+            <p><b>Subject:</b> HTML and CSS</p>
+
+        </div>
+
+
+        <div class="info">
+
+            <h3>Specificity Example</h3>
+
+            <p>This is a normal paragraph.</p>
+
+            <p class="special">
+                This paragraph uses a class selector.
+            </p>
+
+            <p class="special" id="important">
+                This paragraph uses an ID selector.
+            </p>
+
+        </div>
+
+
+    </div>
+</body>
+</html>

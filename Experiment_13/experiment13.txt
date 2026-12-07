@@ -1,0 +1,6 @@
+Experiment No. 13
+
+Aim: Design a product/service card layout using margins, padding, border, backgrounds, width, height, and the CSS box – sizing property.
+
+Program file: experiment13.html
+The HTML code is saved in the accompanying .html file.
